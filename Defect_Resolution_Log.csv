@@ -1,0 +1,12 @@
+ID,Area,Defect,Resolution,Verified by
+D-1,Engine,Membership contribution static when prices edited,CR-1 dynamic membershipEcon(),Sensitivity tests 1–3
+D-2,Engine,Corporate churn/expansion controls inert,CR-2 movement engine,Sensitivity 6–7; coverage rows corpChurn/corpExpansion
+D-3,Engine,CP design selector cosmetic (padel/top-up not applied),CR-3 full pass-through,Sensitivity 9; coverage cpDesign
+D-4,Engine,Global padel share overwrote CP-specific mix,CR-4 product-level sport split,Reconciliation padel/pickleball
+D-5,Engine,Founding discount cost hard-coded,CR-5 dynamic discount cost,"Sensitivity 3, 16"
+D-6,Engine,Activation contribution spread over year,CR-6 recognise at signing (documented change),Fixture superseded rows
+D-7,UI,Approval button implied organisational approval,Renamed 'Save as locally selected management scenario' + production note,Manual + smoke
+D-8,UI,Scenario JSON import unvalidated,"Schema validation, 7 rejection classes",Import validation tests
+D-9,UI,Stale capacity ceiling in CP guard (evaluated before recompute),Guard moved inside recompute(),Headless lifecycle test (3→v2→4 accounts)
+D-10,UI,"Equal-weight KPI walls, no dominant message",Hero hierarchy on all main pages + attention panel,Visual inspection
+D-11,Data,Parity constant used pre-decision-lock member totals (found in v1 build),Constant corrected to Founding-governed values,v1 parity report (retained)

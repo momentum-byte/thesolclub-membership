@@ -1,0 +1,261 @@
+[
+ [
+  "Recognised revenue Y1",
+  2023882.6781,
+  2023883,
+  -0.32,
+  "PASS"
+ ],
+ [
+  "Recognised revenue Y2",
+  4514728.9553,
+  4514729,
+  -0.04,
+  "PASS"
+ ],
+ [
+  "Recognised revenue Y3",
+  5713314.7966,
+  5713315,
+  -0.2,
+  "PASS"
+ ],
+ [
+  "Contribution Y1",
+  1415984.9185,
+  1415985,
+  -0.08,
+  "PASS"
+ ],
+ [
+  "Contribution Y2",
+  3124372.2405,
+  3124372,
+  0.24,
+  "PASS"
+ ],
+ [
+  "Contribution Y3",
+  3929202.2767,
+  3929202,
+  0.28,
+  "PASS"
+ ],
+ [
+  "EBITDA (provisional) Y1",
+  -1764015.0815,
+  -1764015,
+  -0.08,
+  "PASS"
+ ],
+ [
+  "EBITDA (provisional) Y2",
+  -55627.7595,
+  -55628,
+  0.24,
+  "PASS"
+ ],
+ [
+  "EBITDA (provisional) Y3",
+  749202.2767,
+  749202,
+  0.28,
+  "PASS"
+ ],
+ [
+  "Membership exit ARR Y1",
+  2870400,
+  2870400,
+  0,
+  "PASS"
+ ],
+ [
+  "Membership exit ARR Y2",
+  3612134.4,
+  3612134,
+  0.4,
+  "PASS"
+ ],
+ [
+  "Membership exit ARR Y3",
+  4414770.432,
+  4414770,
+  0.43,
+  "PASS"
+ ],
+ [
+  "Corporate exit ARR Y1",
+  780000,
+  780000,
+  0,
+  "PASS"
+ ],
+ [
+  "Corporate exit ARR Y2",
+  1086000,
+  1086000,
+  0,
+  "PASS"
+ ],
+ [
+  "Corporate exit ARR Y3",
+  1560000,
+  1560000,
+  0,
+  "PASS"
+ ],
+ [
+  "Exit ARR total Y1",
+  3650400,
+  3650400,
+  0,
+  "PASS"
+ ],
+ [
+  "Exit ARR total Y2",
+  4698134.4,
+  4698134,
+  0.4,
+  "PASS"
+ ],
+ [
+  "Exit ARR total Y3",
+  5974770.432,
+  5974770,
+  0.43,
+  "PASS"
+ ],
+ [
+  "Break-even month",
+  19,
+  19,
+  0,
+  "PASS"
+ ],
+ [
+  "Peak funding",
+  -2466396.9809,
+  -2466397,
+  0.02,
+  "PASS"
+ ],
+ [
+  "Corporate capacity Y1",
+  0.4177,
+  0.4177,
+  0,
+  "PASS"
+ ],
+ [
+  "Corporate capacity Y2",
+  0.5789,
+  0.5789,
+  0,
+  "PASS"
+ ],
+ [
+  "Corporate capacity Y3",
+  0.8354,
+  0.8354,
+  0,
+  "PASS"
+ ],
+ [
+  "Peak padel Y1",
+  0.0373,
+  0.0373,
+  0,
+  "PASS"
+ ],
+ [
+  "Peak padel Y2",
+  0.0467,
+  0.0467,
+  0,
+  "PASS"
+ ],
+ [
+  "Peak padel Y3",
+  0.0582,
+  0.0582,
+  0,
+  "PASS"
+ ],
+ [
+  "Members Y1",
+  800,
+  800,
+  0,
+  "PASS"
+ ],
+ [
+  "Members Y2",
+  992.4,
+  992.4,
+  0,
+  "PASS"
+ ],
+ [
+  "Members Y3",
+  1208.672,
+  1208.67,
+  0,
+  "PASS"
+ ],
+ [
+  "Corporate accounts Y1",
+  10,
+  10,
+  0,
+  "PASS"
+ ],
+ [
+  "Corporate accounts Y2",
+  15,
+  15,
+  0,
+  "PASS"
+ ],
+ [
+  "Corporate accounts Y3",
+  20,
+  20,
+  0,
+  "PASS"
+ ],
+ [
+  "Founding cohort Y1",
+  80,
+  80,
+  0,
+  "PASS"
+ ],
+ [
+  "Founding cohort Y2",
+  62.4,
+  62.4,
+  0,
+  "PASS"
+ ],
+ [
+  "Founding cohort Y3",
+  48.672,
+  48.67,
+  0,
+  "PASS"
+ ],
+ [
+  "Weighted pipeline (near-term)",
+  346380,
+  346380,
+  0,
+  "PASS"
+ ],
+ [
+  "Future pipeline",
+  43200,
+  43200,
+  0,
+  "PASS"
+ ]
+]

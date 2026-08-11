@@ -1,0 +1,616 @@
+{
+ "results": [
+  {
+   "group": "Base parity",
+   "name": "Recognised revenue Y1-Y3 [EBITDA & Cash!B5:D5]",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Base parity",
+   "name": "Membership exit ARR [Scenarios!K8:K10]",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Base parity",
+   "name": "Corporate exit ARR [Scenarios!L8:L10]",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Base parity",
+   "name": "EBITDA (provisional) [EBITDA & Cash!B8:D8] (corrected per CR-6 activation-at-signing (see Calculation_Correction_Report))",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Base parity",
+   "name": "Break-even month [Monthly Phasing!C27]",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Base parity",
+   "name": "Peak funding [Monthly Phasing!C28] (corrected per CR-6)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Base parity",
+   "name": "Corporate capacity utilisation [Scenarios!AI8:AI10]",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Base parity",
+   "name": "Peak-padel utilisation [Scenarios!AM8:AM10]",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Base parity",
+   "name": "Founding cohort [Scenario Drivers!E8:E10]",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Base parity",
+   "name": "Weighted near-term pipeline [Prospect Pipeline!P46]",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Base parity",
+   "name": "Tier contributions at base prices [Membership Economics!M5:M7]",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Base parity",
+   "name": "Corporate margins [Corporate Products!P5:P8]",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Sensitivity",
+   "name": "Social +10% raises recognised & contribution",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Sensitivity",
+   "name": "Premium −10% lowers LTV & EBITDA",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Sensitivity",
+   "name": "Founding price change flows to discount cost",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Sensitivity",
+   "name": "Churn 15% > 22% > 30% on Y3 members & LTV",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Sensitivity",
+   "name": "CAC 250/500/900 affects payback & funding only",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Sensitivity",
+   "name": "Corporate churn 8/12/18% affects recognised & new-ARR need",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Sensitivity",
+   "name": "Corporate expansion 3/5/8% affects exit ARR",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Sensitivity",
+   "name": "Fixed costs L/B/H move EBITDA & break-even",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Sensitivity",
+   "name": "CP current vs v2 changes capacity & contribution/hr",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Sensitivity",
+   "name": "CP at 2/3/4 accounts escalates utilisation & alerts",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Sensitivity",
+   "name": "Padel share 25/40/55% moves peak-padel & court blend",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Sensitivity",
+   "name": "Off-peak share 60/68/75% moves peak exposure",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Sensitivity",
+   "name": "Corporate redemption L/B/H moves capacity & cost",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Sensitivity",
+   "name": "Partner share 12/15/18% moves recognised",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Sensitivity",
+   "name": "Court discount OFF vs 10/15% lowers court revenue",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Sensitivity",
+   "name": "Founding tranche 0 vs 20 flows to members/ARR/discount",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Control coverage",
+   "name": "Social price → prices.Social",
+   "pass": true,
+   "detail": "changed: recognised,membExitARR,contribution"
+  },
+  {
+   "group": "Control coverage",
+   "name": "Premium price → prices.Premium",
+   "pass": true,
+   "detail": "changed: recognised,ltv"
+  },
+  {
+   "group": "Control coverage",
+   "name": "Founding price → prices.Founding",
+   "pass": true,
+   "detail": "changed: recognised,foundingDiscountCost"
+  },
+  {
+   "group": "Control coverage",
+   "name": "Member targets Social → memberTargets.Social",
+   "pass": true,
+   "detail": "changed: members,recognised"
+  },
+  {
+   "group": "Control coverage",
+   "name": "Member targets Premium → memberTargets.Premium",
+   "pass": true,
+   "detail": "changed: members,recognised"
+  },
+  {
+   "group": "Control coverage",
+   "name": "Founding request → foundingRequest",
+   "pass": true,
+   "detail": "changed: foundingCohort,membExitARR"
+  },
+  {
+   "group": "Control coverage",
+   "name": "Founding tranches → foundingTranches",
+   "pass": true,
+   "detail": "changed: foundingCohort,membExitARR"
+  },
+  {
+   "group": "Control coverage",
+   "name": "Individual churn → churn",
+   "pass": true,
+   "detail": "changed: ltv,members,ebitda"
+  },
+  {
+   "group": "Control coverage",
+   "name": "CAC → cac",
+   "pass": true,
+   "detail": "changed: payback,peakFunding"
+  },
+  {
+   "group": "Control coverage",
+   "name": "Corporate churn → corpChurn",
+   "pass": true,
+   "detail": "changed: corpRecognised,mv"
+  },
+  {
+   "group": "Control coverage",
+   "name": "Corporate expansion → corpExpansion",
+   "pass": true,
+   "detail": "changed: corpExitARR"
+  },
+  {
+   "group": "Control coverage",
+   "name": "SME accounts → corp.SME",
+   "pass": true,
+   "detail": "changed: corpExitARR,corpCapacity"
+  },
+  {
+   "group": "Control coverage",
+   "name": "CP accounts → corp.CP",
+   "pass": true,
+   "detail": "changed: corpExitARR,corpCapacity"
+  },
+  {
+   "group": "Control coverage",
+   "name": "Enterprise accounts → corp.Ent",
+   "pass": true,
+   "detail": "changed: corpExitARR,corpCapacity"
+  },
+  {
+   "group": "Control coverage",
+   "name": "Anchor accounts → corp.Anc",
+   "pass": true,
+   "detail": "changed: corpExitARR,corpCapacity"
+  },
+  {
+   "group": "Control coverage",
+   "name": "SME ACV → acv.SME",
+   "pass": true,
+   "detail": "changed: corpExitARR"
+  },
+  {
+   "group": "Control coverage",
+   "name": "Enterprise ACV → acv.Ent",
+   "pass": true,
+   "detail": "changed: corpExitARR"
+  },
+  {
+   "group": "Control coverage",
+   "name": "Anchor ACV → acv.Anc",
+   "pass": true,
+   "detail": "changed: corpExitARR"
+  },
+  {
+   "group": "Control coverage",
+   "name": "CP design → cpDesign",
+   "pass": true,
+   "detail": "changed: corpCapacity,contribPerHr,maxSafeCP"
+  },
+  {
+   "group": "Control coverage",
+   "name": "Visit multiplier → visitMult",
+   "pass": true,
+   "detail": "changed: recognised"
+  },
+  {
+   "group": "Control coverage",
+   "name": "Corporate redemption → corpRed",
+   "pass": true,
+   "detail": "changed: corpCapacity"
+  },
+  {
+   "group": "Control coverage",
+   "name": "Partner share → partnerShare",
+   "pass": true,
+   "detail": "changed: recognised"
+  },
+  {
+   "group": "Control coverage",
+   "name": "Dining attach → attach.dinRate",
+   "pass": true,
+   "detail": "changed: recognised"
+  },
+  {
+   "group": "Control coverage",
+   "name": "Recovery attach → attach.recRate",
+   "pass": true,
+   "detail": "changed: recognised"
+  },
+  {
+   "group": "Control coverage",
+   "name": "Padel share → padelShare",
+   "pass": true,
+   "detail": "changed: peakPadel,recognised"
+  },
+  {
+   "group": "Control coverage",
+   "name": "Off-peak share → offpeakShare",
+   "pass": true,
+   "detail": "changed: peakPadel"
+  },
+  {
+   "group": "Control coverage",
+   "name": "Fixed costs → fixedMonthly",
+   "pass": true,
+   "detail": "changed: ebitda,breakEven,peakFunding"
+  },
+  {
+   "group": "Control coverage",
+   "name": "Court discount → courtDiscount",
+   "pass": true,
+   "detail": "changed: recognised"
+  },
+  {
+   "group": "Control coverage",
+   "name": "Corp visits SME → corpVisits.SME",
+   "pass": true,
+   "detail": "changed: recognised"
+  },
+  {
+   "group": "Control coverage",
+   "name": "Corp visits CP → corpVisits.CP",
+   "pass": true,
+   "detail": "changed: recognised"
+  },
+  {
+   "group": "Control coverage",
+   "name": "Corp visits Ent → corpVisits.Ent",
+   "pass": true,
+   "detail": "changed: recognised"
+  },
+  {
+   "group": "Control coverage",
+   "name": "Corp visits Anchor → corpVisits.Anc",
+   "pass": true,
+   "detail": "changed: recognised"
+  },
+  {
+   "group": "Control coverage",
+   "name": "Recovery spend → attach.recSpend",
+   "pass": true,
+   "detail": "changed: recognised"
+  },
+  {
+   "group": "Control coverage",
+   "name": "Dining spend → attach.dinSpend",
+   "pass": true,
+   "detail": "changed: recognised"
+  },
+  {
+   "group": "Control coverage",
+   "name": "Court-visit share → courtShare",
+   "pass": true,
+   "detail": "changed: recognised,peakPadel"
+  },
+  {
+   "group": "Control coverage",
+   "name": "Players per court → playersPerCourt",
+   "pass": true,
+   "detail": "changed: recognised,peakPadel"
+  },
+  {
+   "group": "Control coverage",
+   "name": "Corporate peak share → corpPeakShare",
+   "pass": true,
+   "detail": "changed: recognised,peakPadel"
+  },
+  {
+   "group": "Control coverage",
+   "name": "Social allowance → memberAllowance.Social",
+   "pass": true,
+   "detail": "changed: contribution,ltv"
+  },
+  {
+   "group": "Control coverage",
+   "name": "Premium allowance → memberAllowance.Premium",
+   "pass": true,
+   "detail": "changed: contribution,ltv"
+  },
+  {
+   "group": "Control coverage",
+   "name": "Membership service ratio → ratios.membService",
+   "pass": true,
+   "detail": "changed: contribution,ltv"
+  },
+  {
+   "group": "Control coverage",
+   "name": "Points cost ratio → ratios.points",
+   "pass": true,
+   "detail": "changed: contribution"
+  },
+  {
+   "group": "Control coverage",
+   "name": "Allowance redemption → ratios.allowRed",
+   "pass": true,
+   "detail": "changed: contribution"
+  },
+  {
+   "group": "Control coverage",
+   "name": "Court opex ratio → ratios.courtOpex",
+   "pass": true,
+   "detail": "changed: contribution"
+  },
+  {
+   "group": "Control coverage",
+   "name": "Corporate service ratio → ratios.corpService",
+   "pass": true,
+   "detail": "changed: contribution,contribPerHr"
+  },
+  {
+   "group": "Control coverage",
+   "name": "Sales ratio → ratios.sales",
+   "pass": true,
+   "detail": "changed: contribution,contribPerHr"
+  },
+  {
+   "group": "Control coverage",
+   "name": "Account mgmt ratio → ratios.am",
+   "pass": true,
+   "detail": "changed: contribution,contribPerHr"
+  },
+  {
+   "group": "Reconciliation",
+   "name": "Corporate movement identity (renewed+growth+repl=closing, all products/years)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Reconciliation",
+   "name": "ARR bridge (renewal+expansion+new−? = exit)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Reconciliation",
+   "name": "Monthly-to-annual (recognised Y1 = Σ months 1-12)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Reconciliation",
+   "name": "Recognised < exit ARR in growth year (Y1)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Reconciliation",
+   "name": "Padel+pickleball = corporate redeemed hours (Y3)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Reconciliation",
+   "name": "Peak+off-peak = member court hours (Y3)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Reconciliation",
+   "name": "Product capacity sums to utilisation numerator",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Reconciliation",
+   "name": "Founding movement (Y2 = Y1×(1−churn)+tranche)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Reconciliation",
+   "name": "Cash: cumulative(36) = Σ net cash",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Reconciliation",
+   "name": "Capacity alert fires at breach and names constraint",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Reconciliation",
+   "name": "No silent breach in High preset",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Import validation",
+   "name": "valid Base scenario passes",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Import validation",
+   "name": "missing fields rejected",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Import validation",
+   "name": "wrong types rejected",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Import validation",
+   "name": "negative values rejected",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Import validation",
+   "name": "unsupported product id rejected",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Import validation",
+   "name": "out-of-range price rejected",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Import validation",
+   "name": "malformed array rejected",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "group": "Fuzz stress",
+   "name": "200 randomised scenarios: finite outputs, alerts never suppressed, Founding cap held",
+   "pass": true,
+   "detail": "0 failures"
+  }
+ ],
+ "summary": {
+  "Base parity": [
+   12,
+   0
+  ],
+  "Sensitivity": [
+   16,
+   0
+  ],
+  "Control coverage": [
+   46,
+   0
+  ],
+  "Reconciliation": [
+   11,
+   0
+  ],
+  "Import validation": [
+   7,
+   0
+  ],
+  "Fuzz stress": [
+   1,
+   0
+  ]
+ },
+ "corrected": {
+  "ebitda": {
+   "before": [
+    -1764015,
+    -55628,
+    749202
+   ],
+   "after": [
+    -1748227,
+    -75361,
+    722575
+   ],
+   "cause": "CR-6 activation-fee contribution at signing (one-time) instead of spread"
+  },
+  "defaultMode": {
+   "recognised": [
+    2023883,
+    4491089,
+    5680447
+   ],
+   "corpExit": [
+    780000,
+    1120320,
+    1607784
+   ],
+   "note": "corpChurn 12% + expansion 5% now flow into recognised revenue and exit ARR (CR-2)"
+  }
+ }
+}

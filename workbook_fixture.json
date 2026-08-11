@@ -1,0 +1,14 @@
+{"meta":{"workbookVersion":"v1.3","file":"The_Sol_Club_Membership_Capacity_ARR_Model_v1.3.xlsx","extracted":"2026-08-12","method":"Independent recomputation of workbook formulas (verified cell-by-cell against v1.1 audit + v1.3 decision-lock build)","note":"Regression fixture: engine must reproduce these with corpChurn=0, corpExpansion=0 (the workbook does not flow corporate churn into recognised revenue)."},
+"rows":[
+{"sheet":"EBITDA & Cash","cell":"B5:D5","metric":"Recognised revenue Y1-Y3","expected":[2023883,4514729,5713315],"tol":3},
+{"sheet":"Scenarios","cell":"K8:K10","metric":"Membership exit ARR","expected":[2870400,3612134,4414770],"tol":3},
+{"sheet":"Scenarios","cell":"L8:L10","metric":"Corporate exit ARR","expected":[780000,1086000,1560000],"tol":1},
+{"sheet":"EBITDA & Cash","cell":"B8:D8","metric":"EBITDA (provisional)","expected":[-1764015,-55628,749202],"tol":3,"supersededBy":"CR-6 activation-at-signing (see Calculation_Correction_Report)","correctedExpected":[-1748227,-75361,722575]},
+{"sheet":"Monthly Phasing","cell":"C27","metric":"Break-even month","expected":19,"tol":0},
+{"sheet":"Monthly Phasing","cell":"C28","metric":"Peak funding","expected":-2466397,"tol":3,"supersededBy":"CR-6","correctedExpected":-2464722},
+{"sheet":"Scenarios","cell":"AI8:AI10","metric":"Corporate capacity utilisation","expected":[0.4177,0.5789,0.8354],"tol":0.001},
+{"sheet":"Scenarios","cell":"AM8:AM10","metric":"Peak-padel utilisation","expected":[0.0373,0.0467,0.0582],"tol":0.001},
+{"sheet":"Scenario Drivers","cell":"E8:E10","metric":"Founding cohort","expected":[80,62.4,48.67],"tol":0.05},
+{"sheet":"Prospect Pipeline","cell":"P46","metric":"Weighted near-term pipeline","expected":346380,"tol":0},
+{"sheet":"Membership Economics","cell":"M5:M7","metric":"Tier contributions at base prices","expected":[1780.08,3878.88,2484.48],"tol":0.01},
+{"sheet":"Corporate Products","cell":"P5:P8","metric":"Corporate margins","expected":[0.527,0.508,0.463,0.424],"tol":0.002}]}
